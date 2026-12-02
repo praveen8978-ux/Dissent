@@ -1,0 +1,6 @@
+{
+  "min_mass": 0.9,
+  "top_k": 5,
+  "stance": "llm_batch_openai/gpt-oss-20b",
+  "fit_on": "train_sample150"
+}

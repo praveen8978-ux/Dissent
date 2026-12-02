@@ -1,0 +1,11 @@
+{
+  "bias": [
+    7.5,
+    3.0,
+    0.0
+  ],
+  "min_mass": 2.6,
+  "top_k": 5,
+  "stance": "nli_joint_calibrated",
+  "fit_on": "train"
+}

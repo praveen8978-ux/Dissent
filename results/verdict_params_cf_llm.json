@@ -1,0 +1,8 @@
+{
+  "min_mass": 0.1,
+  "conflict_threshold": 0.5,
+  "min_side": 0.25,
+  "top_k": 5,
+  "stance": "llm_batch_openai/gpt-oss-20b",
+  "fit_on": "cf_tune_enriched150"
+}
